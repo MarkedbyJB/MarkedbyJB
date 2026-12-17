@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MarkedbyJB | Graphic Design Studio</title>
+  <link rel="stylesheet" href="base.css">
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="header-logo">
+      <img src="images/logo.png" alt="MarkedbyJB Studio Logo">
+    </a>
+    <nav>
+      <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="work.html">Work</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro">
+      <p class="eyebrow">Creative Studio &bull; Available for Projects</p>
+      <h1>MarkedbyJB<span class="accent-dot">.</span></h1>
+      <p class="lead">Designing with intention. Branding with staying power. Independent graphic design studio crafting cohesive brand identities, packaging, and digital experiences.</p>
+      <a href="work.html" class="btn">View Work</a>
+      <button type="button" class="btn-outline" onclick="openVideoModal()">Watch Studio Reel</button>
+    </section>
+
+    <section class="content-grid">
+      <div class="content-block">
+        <span class="num">01</span>
+        <h2>Brand Identity</h2>
+        <p>Distinctive logomarks, typography systems, and visual guidelines built to strip away clutter and make your brand unmistakable across every touchpoint.</p>
+      </div>
+
+      <div class="content-block">
+        <span class="num">02</span>
+        <h2>Digital Design</h2>
+        <p>Responsive websites, clean grid layouts, and purposeful user interfaces engineered for speed, clarity, and effortless navigation on any screen.</p>
+      </div>
+
+      <div class="content-block">
+        <span class="num">03</span>
+        <h2>Creative Direction</h2>
+        <p>Cohesive visual storytelling, campaign art direction, and launch strategy that align every design decision with your long-term brand vision.</p>
+      </div>
+    </section>
+
+    <section class="video-section">
+      <p class="eyebrow">Design Process</p>
+      <h2>How Visual Systems Come Together</h2>
+      <p>Take a closer look at how clean typography, grid structure, and visual hierarchy shape modern brand identity design.</p>
+      <div class="video-box">
+        <iframe src="https://www.youtube.com/embed/YqQx75OPRa0" title="Beginning Graphic Design Fundamentals" allowfullscreen></iframe>
+      </div>
+    </section>
+  </main>
+
+  <div id="videoPopup" class="video-modal" onclick="closeVideoModal()">
+    <div class="modal-content" onclick="event.stopPropagation()">
+      <button type="button" class="close-btn" onclick="closeVideoModal()">Close Video &times;</button>
+      <iframe id="popupFrame" src="https://www.youtube.com/embed/YqQx75OPRa0" title="MarkedbyJB Studio Reel" allowfullscreen></iframe>
+    </div>
+  </div>
+
+  <footer>
+    <div>
+      <img src="images/logo.png" alt="MarkedbyJB Logo" class="footer-logo">
+      <p class="footer-contact"><a href="tel:8167231438">(816) 723-1438</a> &bull; <a href="mailto:MarkedbyJB@gmail.com">MarkedbyJB@gmail.com</a></p>
+    </div>
+    <p>&copy; 2026 MarkedbyJB &bull; Educational Project (CMIS 410)</p>
+  </footer>
+
+  <script>
+    function openVideoModal() {
+      var modal = document.getElementById("videoPopup");
+      var frame = document.getElementById("popupFrame");
+      frame.src = "https://www.youtube.com/embed/YqQx75OPRa0?autoplay=1";
+      modal.classList.add("open");
+    }
+
+    function closeVideoModal() {
+      var modal = document.getElementById("videoPopup");
+      var frame = document.getElementById("popupFrame");
+      frame.src = "";
+      modal.classList.remove("open");
+    }
+  </script>
+
+</body>
+</html>

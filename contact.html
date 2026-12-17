@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | MarkedbyJB</title>
+  <link rel="stylesheet" href="base.css">
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="header-logo">
+      <img src="images/logo.png" alt="MarkedbyJB Studio Logo">
+    </a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="work.html">Work</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro">
+      <p class="eyebrow">Get in Touch</p>
+      <h1>Let's Work Together</h1>
+      <p class="lead">Have a brand identity, website, or creative project in mind? Send a message below or reach out directly.</p>
+    </section>
+
+    <div class="contact-layout">
+      <form class="contact-form" action="mailto:MarkedbyJB@gmail.com" method="post" enctype="text/plain">
+        <div class="form-group">
+          <label for="name">Your Name</label>
+          <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+        </div>
+
+        <div class="form-group">
+          <label for="project-type">Project Type</label>
+          <select id="project-type" name="project_type">
+            <option value="Brand Identity">Brand Identity</option>
+            <option value="Digital / Web Design">Digital / Web Design</option>
+            <option value="Creative Direction">Creative Direction</option>
+            <option value="Other">Other</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="details">Project Details</label>
+          <textarea id="details" name="details" rows="5" maxlength="500" placeholder="Tell me about your project, goals, and timeline..." required></textarea>
+        </div>
+
+        <button type="submit" class="btn">Send Inquiry</button>
+      </form>
+
+      <div class="contact-details">
+        <div class="detail-block">
+          <span class="num">Direct Email</span>
+          <p><a href="mailto:MarkedbyJB@gmail.com">MarkedbyJB@gmail.com</a></p>
+        </div>
+
+        <div class="detail-block">
+          <span class="num">Phone (Tap to Call or Text)</span>
+          <p><a href="tel:8167231438">(816) 723-1438</a></p>
+        </div>
+
+        <div class="detail-block">
+          <span class="num">Portfolio</span>
+          <p><a href="https://www.behance.net/jabyronhollis1" target="_blank" class="outside-link">behance.net/jabyronhollis1</a></p>
+        </div>
+
+        <div class="detail-block">
+          <span class="num">Studio Hours</span>
+          <p>Monday &ndash; Friday<br>9:00 AM &ndash; 5:00 PM CST<br>(In-person &amp; virtual meetings by appointment only)</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div>
+      <img src="images/logo.png" alt="MarkedbyJB Logo" class="footer-logo">
+      <p class="footer-contact"><a href="tel:8167231438">(816) 723-1438</a> &bull; <a href="mailto:MarkedbyJB@gmail.com">MarkedbyJB@gmail.com</a></p>
+    </div>
+    <p>&copy; 2026 MarkedbyJB &bull; Educational Project (CMIS 410)</p>
+  </footer>
+
+</body>
+</html>
